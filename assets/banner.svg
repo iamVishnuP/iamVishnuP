@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Vishnu P. — Python Backend Developer</title>
+  <desc id="desc">A dark charcoal GitHub banner with lime-accented dimensional hexagons on the right.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10140f"/>
+      <stop offset=".55" stop-color="#0d110d"/>
+      <stop offset="1" stop-color="#151b11"/>
+    </linearGradient>
+    <linearGradient id="hexFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#293322"/>
+      <stop offset=".52" stop-color="#171e15"/>
+      <stop offset="1" stop-color="#0d120d"/>
+    </linearGradient>
+    <linearGradient id="hexFillAlt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#20291b"/>
+      <stop offset=".55" stop-color="#111710"/>
+      <stop offset="1" stop-color="#080d09"/>
+    </linearGradient>
+    <linearGradient id="limeEdge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e0f36e"/>
+      <stop offset=".48" stop-color="#b8d64c"/>
+      <stop offset="1" stop-color="#526b24"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#b8d64c" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#b8d64c" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="5" result="blur"/>
+      <feOffset dy="5" result="offset"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".42"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="rightClip">
+      <rect x="620" y="0" width="580" height="300"/>
+    </clipPath>
+    <style>
+      .hex { stroke:#303a29; stroke-width:1.2; stroke-linejoin:round; }
+      .mono { font-family:Inter, "Segoe UI", Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="298" rx="17" fill="none" stroke="#343b30" stroke-opacity=".72"/>
+
+  <!-- Soft ambient light behind the geometric pattern -->
+  <g clip-path="url(#rightClip)">
+    <ellipse cx="1000" cy="145" rx="330" ry="230" fill="url(#glow)"/>
+    <path d="M640 0V300" stroke="#a9c94b" stroke-opacity=".08"/>
+
+    <!-- Rear hexagon layer -->
+    <g filter="url(#shadow)">
+      <polygon class="hex" fill="url(#hexFillAlt)" points="755,18 824,58 824,138 755,178 686,138 686,58"/>
+      <polygon class="hex" fill="url(#hexFill)" points="894,-22 963,18 963,98 894,138 825,98 825,18"/>
+      <polygon class="hex" fill="url(#hexFillAlt)" points="1032,18 1101,58 1101,138 1032,178 963,138 963,58"/>
+      <polygon class="hex" fill="url(#hexFill)" points="1170,-22 1239,18 1239,98 1170,138 1101,98 1101,18"/>
+      <polygon class="hex" fill="url(#hexFill)" points="686,138 755,178 755,258 686,298 617,258 617,178"/>
+      <polygon class="hex" fill="url(#hexFillAlt)" points="824,138 893,178 893,258 824,298 755,258 755,178"/>
+      <polygon class="hex" fill="url(#hexFill)" points="963,138 1032,178 1032,258 963,298 894,258 894,178"/>
+      <polygon class="hex" fill="url(#hexFillAlt)" points="1101,138 1170,178 1170,258 1101,298 1032,258 1032,178"/>
+    </g>
+
+    <!-- Selected illuminated edges -->
+    <g fill="none" stroke="url(#limeEdge)" stroke-width="2.1" stroke-linecap="round" opacity=".95">
+      <path d="M824 58L824 138L755 178"/>
+      <path d="M963 98L894 138L825 98"/>
+      <path d="M1101 58L1101 138L1032 178"/>
+      <path d="M755 178L755 258L686 298"/>
+      <path d="M893 178L893 258L824 298"/>
+      <path d="M1032 178L1032 258L963 298"/>
+    </g>
+    <g fill="#d9f36b">
+      <circle cx="824" cy="138" r="3.2"/>
+      <circle cx="963" cy="98" r="3.2"/>
+      <circle cx="1101" cy="138" r="3.2"/>
+      <circle cx="893" cy="258" r="3.2"/>
+      <circle cx="1032" cy="258" r="3.2"/>
+    </g>
+    <path d="M640 0H1200" stroke="#b8d64c" stroke-opacity=".05"/>
+  </g>
+
+  <!-- Text area: name stays still, title fades in, tagline types once -->
+  <rect x="82" y="66" width="5" height="168" rx="2.5" fill="#c5d86d"/>
+
+  <text class="mono" x="120" y="132" font-size="58" font-weight="750" letter-spacing="1.2" fill="#f1f3eb">VISHNU P<tspan fill="#c5d86d">.</tspan></text>
+
+  <text class="mono" x="122" y="178" font-size="22" font-weight="650" letter-spacing="3.2" fill="#c5d86d" opacity="0">
+    PYTHON BACKEND DEVELOPER
+    <animate attributeName="opacity" values="0;1;1" keyTimes="0;0.22;1" dur="1.8s" begin="0s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" values="0 7;0 0;0 0" keyTimes="0;0.22;1" dur="1.8s" begin="0s" fill="freeze"/>
+  </text>
+
+  <defs>
+    <clipPath id="taglineReveal">
+      <rect x="120" y="193" width="0" height="32">
+        <animate attributeName="width" from="0" to="470" dur="2.6s" begin="1.2s" fill="freeze"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <text class="mono" x="122" y="216" font-size="18" font-weight="400" letter-spacing=".35" fill="#a4aa9d" clip-path="url(#taglineReveal)">Python  ·  Django  ·  REST APIs  ·  AI Integration</text>
+
+  <!-- Blinking typing cursor; stops at the end of the revealed line -->
+  <rect x="122" y="201" width="2" height="19" rx="1" fill="#c5d86d" opacity="0">
+    <animate attributeName="x" values="122;592" dur="2.6s" begin="1.2s" fill="freeze"/>
+    <animate attributeName="opacity" values="0;1;1;0;1;0" keyTimes="0;.02;.8;.84;.9;1" dur="0.8s" begin="1.2s" repeatCount="3"/>
+    <set attributeName="opacity" to="0" begin="4.6s" />
+  </rect>
+
+  <!-- Subtle bottom accent -->
+  <path d="M82 258H560" stroke="#a9c94b" stroke-opacity=".14"/>
+  <circle cx="82" cy="258" r="2" fill="#c5d86d" fill-opacity=".7"/>
+</svg>
