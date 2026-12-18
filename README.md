@@ -30,37 +30,19 @@ My interests include:
 
 <div align="center">
 
-**Programming**
+<img src="https://skillicons.dev/icons?i=python,django,sqlite,mysql,git,github&theme=dark" alt="Tech Stack">
 
-<img src="https://skillicons.dev/icons?i=python" height="42" alt="Python">
+<br><br>
 
-<br>
+<strong>Backend:</strong> Python · Django · Django REST Framework
 
-**Backend Development**
+<strong>Database:</strong> SQLite · MySQL · Django ORM
 
-<img src="https://skillicons.dev/icons?i=django" height="42" alt="Django">
+<strong>AI:</strong> Google Gemini API · google-genai
 
-<br>
-
-**Databases**
-
-<img src="https://skillicons.dev/icons?i=sqlite,mysql" height="42" alt="SQLite and MySQL">
-
-<br>
-
-**Tools & Platforms**
-
-<img src="https://skillicons.dev/icons?i=git,github" height="42" alt="Git and GitHub">
+<strong>Tools:</strong> Git · GitHub
 
 </div>
-
-| Area | Technologies |
-|---|---|
-| Programming | Python |
-| Backend | Django, Django REST Framework, REST APIs |
-| Database | SQLite, MySQL, Django ORM |
-| AI Integration | Google Gemini API, `google-genai` |
-| Tools | Git, GitHub |
 
 ## Featured Projects
 
@@ -154,7 +136,7 @@ A backend application for maintaining personal food records and tracking calorie
 
 <br>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=iamVishnuP&bg_color=0D1117&color=EAECE5&line=C5D86D&point=C5D86D&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph">
+
 
 </div>
 
@@ -172,19 +154,16 @@ I'm interested in Python and Django backend development opportunities, collabora
 <div align="center">
 
 <a href="https://vishnu-ps-portfolio.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-C5D86D?style=for-the-badge&logo=vercel&logoColor=101210" alt="Portfolio">
+  <img src="https://img.shields.io/badge/Portfolio-Visit-C5D86D?style=for-the-badge&logo=vercel&logoColor=101210" alt="Portfolio">
 </a>
-&nbsp;
 <a href="https://www.linkedin.com/in/vishnu-p-s-dev">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
 </a>
-&nbsp;
 <a href="https://github.com/iamVishnuP">
-<img src="https://img.shields.io/badge/GitHub-191C18?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/GitHub-Follow-191C18?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 </a>
 
-<br><br>
-
+</div>
 *Building, learning, and improving one project at a time.*
 
 </div>
