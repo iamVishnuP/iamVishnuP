@@ -5,26 +5,18 @@
 <br>
 
 <a href="https://vishnu-ps-portfolio.vercel.app/">Portfolio</a>
-&nbsp;&nbsp;·&nbsp;&nbsp;
+&nbsp; · &nbsp;
 <a href="https://www.linkedin.com/in/vishnu-p-s-dev">LinkedIn</a>
-&nbsp;&nbsp;·&nbsp;&nbsp;
-<a href="https://github.com/iamVishnuP">GitHub</a>
 
 </div>
 
 ## About Me
 
-I'm Vishnu P., a Computer Science and Engineering graduate focused on Python backend development.
+I'm Vishnu P., a Computer Science and Engineering graduate focused on backend development with Python.
 
-I work with Python, Django, and Django REST Framework to build backend applications and REST APIs. I'm also exploring AI integration using the Google Gemini API to add intelligent features to practical applications.
+I build backend applications and REST APIs using Django and Django REST Framework. I'm also exploring AI integration with Google Gemini to bring intelligent capabilities into practical applications.
 
-My interests include:
-
-- Building REST APIs with Django REST Framework.
-- Implementing authentication and role-based access control.
-- Designing relational data models using Django ORM.
-- Integrating AI capabilities into backend applications.
-- Understanding backend architecture and application workflows.
+I'm particularly interested in backend architecture, API development, database design, authentication, and building applications that solve real-world problems.
 
 ## Tech Stack
 
@@ -44,102 +36,98 @@ My interests include:
 
 ## Featured Projects
 
-### 01. Exam Tutor
+### 01 · Exam Tutor
 
-**An online examination platform backend with AI-assisted answer evaluation.**
+**Online Examination Platform — Backend**
 
-Tutors create assessments, students submit answers, and submitted answers can be evaluated manually or using Google Gemini.
+An examination platform backend where tutors create assessments, students submit answers, and answers can be evaluated using AI or manually by tutors.
 
-**Key features**
+**Highlights**
 - Custom user model with tutor and student roles.
-- Separate tutor and student profiles.
 - Assessment, question, submission, and answer management.
 - AI-assisted answer evaluation using Google Gemini.
 - JSON response validation and marks-range checking.
 - Manual tutor evaluation and result publishing.
 
-**Technology:** Python · Django · Django REST Framework · Google Gemini API · SQLite
+`Python` `Django` `DRF` `Gemini API` `SQLite`
 
 [View Repository →](https://github.com/iamVishnuP/exam_tutor)
 
----
+### 02 · Learning Management System
 
-### 02. Learning Management System
+**Course Management Platform — Backend**
 
-**A course management backend for tutors and students.**
+A learning management backend that enables tutors to organize courses and learning materials while students can enroll and interact with course activities.
 
-Tutors can create courses and organize learning content, while students can enroll and interact with course activities.
-
-**Key features**
+**Highlights**
 - Role-based tutor and student accounts.
-- Course creation and management.
-- Modules and lessons with ordered content.
+- Course, module, and lesson management.
 - Student enrollment and course reviews.
 - Module-based task management.
 - Email notifications.
 
-**Technology:** Python · Django · Django REST Framework · SQLite
+`Python` `Django` `DRF` `SQLite`
 
 [View Repository →](https://github.com/iamVishnuP/learning_management_platform)
 
----
+### 03 · Expense Tracker
 
-### 03. Expense Tracker
+**Personal Expense Management — Backend**
 
-**A personal expense management backend with AI-assisted receipt processing.**
+A personal expense management application with expense summaries and AI-assisted receipt data extraction.
 
-Users can manage their expenses, view spending summaries, and extract transaction information from uploaded bill images.
-
-**Key features**
-- User registration and token authentication.
-- Expense creation, retrieval, updating, and deletion.
-- User-specific expense records.
+**Highlights**
+- Token-based authentication.
+- Expense CRUD operations with user-specific access.
 - Daily and monthly expense summaries.
 - Category-based expense breakdowns.
-- AI-assisted receipt data extraction using Google Gemini.
+- Receipt data extraction using Google Gemini.
 
-**Technology:** Python · Django · Django REST Framework · Google Gemini API · SQLite
+`Python` `Django` `DRF` `Gemini API` `SQLite`
 
 [View Repository →](https://github.com/iamVishnuP/expense_tracker)
 
----
+### 04 · Calorie Tracker
 
-### 04. Calorie Tracker
+**Personal Food & Calorie Logging — Backend**
 
-**A backend application for maintaining personal food and calorie records.**
+A backend application for maintaining personal food records and tracking calorie information.
 
-Users can maintain food logs with serving information, calorie values, and meal categories.
-
-**Key features**
-- User registration and profile information.
-- Food log creation and management.
+**Highlights**
+- User registration and profile management.
+- Food log CRUD operations.
 - Serving size and calorie records.
-- Meal categorization: breakfast, lunch, dinner, and snacks.
-- Optional food image uploads.
-- User-specific food records.
+- Meal categorization.
+- Food image uploads.
 
-**Technology:** Python · Django · Django REST Framework · SQLite
+`Python` `Django` `DRF` `SQLite`
 
 [View Repository →](https://github.com/iamVishnuP/calorie_tracker)
 
----
-
 ## Education
 
-**Bachelor of Technology — Computer Science and Engineering**
+**B.Tech — Computer Science and Engineering**
 
 Thejus Engineering College  
 APJ Abdul Kalam Technological University (KTU)
 
-## Let's Connect
+## Connect
 
-I'm interested in Python and Django backend development opportunities, collaborating on practical software projects, and learning from the developer community.
-
-- **Portfolio:** [vishnu-ps-portfolio.vercel.app](https://vishnu-ps-portfolio.vercel.app/)
-- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/vishnu-p-s-dev)
-- **GitHub:** [iamVishnuP](https://github.com/iamVishnuP)
+I'm open to connecting with developers, collaborating on interesting projects, and exploring Python/Django backend development opportunities.
 
 <div align="center">
+
+<a href="https://vishnu-ps-portfolio.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit-667A28?style=for-the-badge&logo=vercel&logoColor=white">
+</a>
+<a href="https://www.linkedin.com/in/vishnu-p-s-dev">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
+</a>
+<a href="https://github.com/iamVishnuP">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+<br><br>
 
 *Building, learning, and improving one project at a time.*
 
